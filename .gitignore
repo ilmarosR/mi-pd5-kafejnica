@@ -1,6 +1,0 @@
-# Datubāze tiek izveidota automātiski, to neglabā Git
-kafejnica.db
-__pycache__/
-.venv/
-*.pyc
-.DS_Store
