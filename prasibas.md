@@ -143,3 +143,13 @@ Viena lapa `static/index.html`, ko atver adresē `http://127.0.0.1:5000/`.
 ## Precizējumi
 
 (Aizpilda students U1 solī pēc sarunas ar MI aģentu.)
+1	Vai nepieejamie ēdieni ēdienkartē jāpaslēpj vai jāparāda bez iespējas tos pasūtīt?	
+   Nepieejamie ēdieni. Ēdienkartē (gan GET /api/edieni, gan saskarnē) rāda tikai pieejamos ēdienus (pieejams = 1).
+2	Vai statusus drīkst mainīt tikai secībā jauns → gatavo → gatavs → izsniegts, vai arī atpakaļ un izlaižot posmus?	
+   Statusa maiņa. Statuss mainās tikai uz priekšu un tikai par vienu soli: jauns → gatavo → gatavs → izsniegts. 
+3	Ja vienā pieprasījumā viens ēdiens atkārtojas vairākās rindās, vai rindas jāapvieno, jāsaglabā atsevišķi vai pieprasījums jānoraida?	
+   Viens ēdiens vairākkārt. Ja vienā pasūtījumā viens ēdiens norādīts vairākās rindās, tās apvieno vienā rindā, saskaitot daudzumu. Apvienotajam daudzumam arī jābūt 1–10.
+4	Vai baristas statusa maiņai nepieciešama piekļuves aizsardzība?	
+   Nē
+5	Kāds paziņojums jāparāda, ja serveris nav sasniedzams un atbildi saņemt neizdodas?	
+   Citāda maiņa (atpakaļ vai pārlecot soli) → 400
